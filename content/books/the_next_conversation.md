@@ -1,6 +1,6 @@
 ---
 title: "The Next Conversation"
-date: 2026-11-28 09:00:00 -06:00
+date: 2026-11-28 11:00:00 -06:00
 tags: ["Books", "Self-Help", "Book Review"]
 description: "A quick review of The Next Conversation"
 ---
